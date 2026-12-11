@@ -33,6 +33,10 @@ flowchart LR
 
 Physical provisioning, a Kubernetes operator, RBAC, and gRPC are outside this local simulation.
 
+## How it works
+
+When you reserve GPUs, the API checks how many units are free in the selected pool and records the allocation in the same SQLite write transaction. Concurrent requests therefore see capacity after earlier reservations have been applied. Releasing an allocation frees its GPUs and records the end time used to calculate GPU-hours.
+
 ## Test and benchmark
 
 ```sh

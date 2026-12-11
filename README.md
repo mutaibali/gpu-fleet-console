@@ -18,6 +18,10 @@ python3 app.py --port 8080
 
 Open [localhost:8080](http://127.0.0.1:8080). Use `--db path/to/demo.sqlite3` to run with a separate database.
 
+## Data sources
+
+The demo uses synthetic GPU pools and workload allocations seeded into SQLite on first run. Pool capacities and initial reservations are defined in [`core.py`](core.py). GPU-hours are calculated from the seeded and newly created allocations. No external datasets are required.
+
 ## Architecture
 
 ```mermaid

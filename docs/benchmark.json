@@ -1,0 +1,15 @@
+{
+  "workload": "Allocate one GPU and release it (two HTTP requests per iteration)",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "transport": "memory",
+  "python": "3.14.3",
+  "workers": 8,
+  "iterations": 500,
+  "warmup_iterations": 10,
+  "iterations_per_second": 1401.2,
+  "p50_ms": 0.387,
+  "p95_ms": 4.536,
+  "statuses": {
+    "200": 500
+  }
+}
